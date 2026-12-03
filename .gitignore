@@ -1,0 +1,12 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Generated Go mobile framework
+sendboxz/Frameworks/FirmwareDirs.xcframework/
+
+# Local artifacts
+*.ipa
+*.zip
